@@ -1,0 +1,8 @@
+
+python-dotenv>=1.0.0 
+fastmcp 
+pyngrok  
+duckduckgo-search 
+requests
+bs4
+langchain_community
